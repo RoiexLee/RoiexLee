@@ -16,9 +16,9 @@ Here are some ideas to get you started:
 -->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C757%20hrs%2039%20mins-blue?style=flat-square)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C758%20hrs%2029%20mins-blue?style=flat-square)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-589%20hrs%2018%20mins-blue?style=flat-square)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-594%20hrs%2056%20mins-blue?style=flat-square)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat-square)
 
@@ -28,37 +28,37 @@ Here are some ideas to get you started:
 
 ```text
 💬 Programming Languages: 
-Other                    25 hrs 36 mins      ███████████████████░░░░░░   77.46 % 
-Markdown                 4 hrs 49 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.62 % 
-HTML                     1 hr 13 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.71 % 
-Python                   1 hr 13 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.70 % 
-GLSL                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 % 
+Other                    24 hrs 32 mins      ████████████████████░░░░░   78.18 % 
+Markdown                 4 hrs 6 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.11 % 
+HTML                     1 hr 13 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.91 % 
+Python                   1 hr 4 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.42 % 
+JSON                     21 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.12 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 32 hrs 22 mins (97.91%)
+⏱ AI Coding Time: 30 hrs 42 mins (97.8%)
 
-✍️ 796 lines written by AI, 8 lines written by hand (99.0% AI-written)
+✍️ 764 lines written by AI, 8 lines written by hand (98.96% AI-written)
 
-🔤 4,546,994 Input Tokens, 513,658 Output Tokens
+🔤 4,472,845 Input Tokens, 546,620 Output Tokens
 
-💵 $82.73 Estimated AI Cost This Week
+💵 $91.44 Estimated AI Cost This Week
 
-🧠 123 AI Sessions, 302 AI Prompts
+🧠 125 AI Sessions, 318 AI Prompts
 
-GPT                      525 lines           ████████████████░░░░░░░░░   65.87 % 
-GLM                      272 lines           █████████░░░░░░░░░░░░░░░░   34.13 % 
+GLM                      442 lines           ██████████████░░░░░░░░░░░   57.78 % 
+GPT                      323 lines           ███████████░░░░░░░░░░░░░░   42.22 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.0% of written lines came from AI
-📝 Concise Prompter — average 129 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 2.69% of changed lines were hand-edited
+🤖 AI-Driven — 98.96% of written lines came from AI
+📝 Concise Prompter — average 153 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🚀 High AI Trust — 2.8% of changed lines were hand-edited
 ```
 
 
- Last Updated on 25/12/2026 23:12:20 UTC
+ Last Updated on 26/12/2026 22:18:20 UTC
 <!--END_SECTION:waka-->
